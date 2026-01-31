@@ -1,0 +1,5 @@
+server:
+  port: 8080
+
+employee:
+  message: "Welcome to the Employee Service!"
