@@ -1,0 +1,5 @@
+server:
+  port: 8080
+
+demo:
+  message: "Welcome to the Demo Config Service!"
